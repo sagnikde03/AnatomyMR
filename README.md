@@ -104,7 +104,7 @@ flowchart LR
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/AnatomyMR.git
+   git clone https://github.com/sagnikde03/AnatomyMR.git
    cd AnatomyMR
    ```
    *(Ensure `git` is installed so Unity Package Manager can fetch `com.coplaydev.coplay` from `Packages/manifest.json`.)*
@@ -188,7 +188,7 @@ Unity -batchmode -quit -nographics -projectPath . -executeMethod AVMRProjectVali
 - **Narration audio:** Pre-generated `.aiff` clips under `Assets/AVMR/Resources/Narration/` (23 clips matching layer and bone labels).
 - **Templates & samples:** Built on Unity's Mixed Reality Template (`Assets/MRTemplateAssets/`), XR Interaction Toolkit `3.3.0` samples, XR Hands `1.7.1` samples, and TextMesh Pro default resources.
 
-*Verify upstream license terms for third-party 3D assets and Unity template packages before commercial redistribution.*
+*Third-party 3D assets and Unity template packages remain subject to their respective upstream licenses.*
 
 ---
 
