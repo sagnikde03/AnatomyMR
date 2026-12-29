@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "AnatomyMR"
+message: "If you use this software in your research or teaching, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "De"
+    given-names: "Sagnik"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+keywords:
+  - mixed-reality
+  - human-anatomy
+  - unity
+  - openxr
+  - ar-foundation
+  - xr-interaction-toolkit
+  - medical-education
